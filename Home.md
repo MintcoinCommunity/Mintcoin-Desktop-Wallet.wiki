@@ -1,0 +1,166 @@
+## Release 2.1.2
+
+<a href="https://linkify.me/OSwIoY7"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/OSwIoY7">MintCoin for Windows</a>
+
+<a href="https://github.com/MintCoinCommunity/MintCoin-Desktop-Wallet/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/MintCoinCommunity/MintCoin-Desktop-Wallet/releases">MintCoin for Mac</a>
+
+<a href="https://github.com/MintCoinCommunity/MintCoin-Desktop-Wallet/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/MintCoinCommunity/MintCoin-Desktop-Wallet/releases">MintCoin for Linux</a>
+
+
+
+[![Build status](https://ci.appveyor.com/api/projects/status/h3v3ap1kswi1tyyt?svg=true)](https://ci.appveyor.com/project/sdottaka/winmerge/build/artifacts)
+[![CI](https://github.com/WinMerge/winmerge/workflows/CI/badge.svg)](https://github.com/WinMerge/winmerge/actions)
+[![Github Releases All](https://img.shields.io/github/downloads/winmerge/winmerge/total.svg)](https://github.com/WinMerge/winmerge/releases/latest)
+[![Join the chat at https://gitter.im/consensys/truffle](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/consensys/truffle?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![Coverage Status](https://coveralls.io/repos/github/trufflesuite/truffle/badge.svg)](https://coveralls.io/github/trufflesuite/truffle)
+
+
+
+## MintCoin Specifications
+
+* Pure Proof-of-Stake
+* 30 seconds block target
+* Difficulty retargets every block
+* PoS minimum age: 20 days
+* PoS maximum age: 40 days
+* PoS interest: 5% annual
+* 4 confirmations for transaction
+  * Fast 2 minutes confirmation time for transactions!
+* 60 confirmations for minted blocks
+* Ports: 12788 (connection) and 12789 (RPC)
+
+## Community 
+
+The official MintCoin web site:
+
+https://www.mintcoinofficial.eu/
+
+The MintCoin team can be reached by e-mail:
+
+info@mintcoinofficial.eu
+
+The Telegram MintCoin group:
+
+https://t.me/OfficialMintcoin
+
+The MintCoin team is on Twitter:
+
+https://twitter.com/MintCoin_Team
+
+We have a Discord server:
+
+https://discord.gg/g9EeSk3
+
+Our Reddit page:
+
+https://www.reddit.com/r/MintCoin/
+
+Our Facebook page:
+
+https://www.facebook.com/MintCoin-Official-Community-328740334335003/
+
+Finally, if you are looking for a block explorer you can use this:
+
+https://prohashing.com/explorer/Mintcoin/
+
+## FAQ
+
+Q: How long does it take before I can start minting?  
+A: You can mint 20 days after you get MintCoin in your wallet.
+
+Q: What interest rate do I get?  
+A: 5% annually (that is, 5% per year).
+
+Q: My wallet is taking really long to synchronize. How can I speed this up?  
+A: For now, you can either be patient or download a snapshot (sorry).  
+   You can find a snapshot here:  
+     https://mega.nz/#F!uKIQhYRY!CzW5ZhvHHEQ9hmX8-Wpoqw
+   Stop your wallet, extract that into your MintCoin directory, and
+   then restart your wallet. It will then start synchronizing from the
+   time the last snapshot was taken.
+
+Q: When will MintCoin get added to more exchanges?  
+A: Most exchanges ask for money to get added, typically a _lot_ of Bitcoin.
+   Until someone organizes an effort to collect a lot of Bitcoin for this,
+   MintCoin will probably not be added to any exchanges.
+
+Q: When will there be a MintCoin coin burn?  
+A: A coin burn is used by investors to drive up the value of a crypto
+   currency. Some members of the community think this is a good idea,
+   others do not. Right now no coin burn is in progress or planned.
+
+Q: I have other questions. Are there other answers?   
+A: The official FAQ can be found here:  
+   https://docs.google.com/document/d/15tFqSIewTvJTZFdREVPgZgTbFGCc3VhCfM_hN9b7GaE
+
+## Downloading the MintCoin Wallet
+
+The first way to get the wallet is to download binaries from the
+GitHub releases link:
+
+https://github.com/MintCoinCommunity/MintCoin-Desktop-Wallet/releases
+
+## Building the MintCoin Wallet
+
+There are two separate flavors of MintCoin wallet:
+
+* Graphical version (a.k.a. `MintCoin-Qt`)
+* Daemon version (a.k.a. `mintcoind`)
+
+They both share much of the same code and are both in the same
+repository, but they are built differently.
+
+Directions for the graphical version are found in
+[doc/readme-qt.rst](doc/readme-qt.rst).
+
+Directions for the daemon version are found in
+[doc/build-unix.txt](doc/build-unix.txt),
+[doc/windows-cross-compile.md](doc/windows-cross-compile.md), or
+[doc/build-osx.txt](doc/build-osx.txt), depending on whether you are
+building for a Unix-like system, Microsoft Windows, or macOS,
+respectively.
+
+Note that documentation for building Windows or macOS versions is
+out-of-date and may not work. Please let us know if you get it to
+work!
+
+## Configuring the MintCoin Wallet
+
+By default the wallet has a file called `MintCoin.conf` which stores
+the configuration. The location of this file depends on whether you
+running in Linux, Windows, or macOS:
+
+|   OS    | Default configuration file                             |
+|---------|--------------------------------------------------------|
+| Linux   | `~/.MintCoin/MintCoin.conf`                            |
+| Windows | `%USERPROFILE%\AppData\Roaming\MintCoin\MintCoin.conf` |
+| macOS   | `~/Library/Application Support/MintCoin/MintCoin.conf` |
+
+Usually this will mean something like
+`/home/someuser/.MintCoin/MintCoin.conf` for Linux,
+`C:\Users\SomeUser\AppData\Roaming\MintCoin\MintCoin.conf` for Windows,
+and
+`/Users/SomeUser/Library/Application Support/MintCoin/MintCoin.conf`
+for macOS.
+
+(Note that there is a separate configuration file for the GUI
+application, in a separate directory and called `MintCoin-Qt.conf`.
+Generally that should only be updated by the configuration menus in
+the GUI wallet itself.)
+
+Each line in the configuration file looks like `option=value`, sort of
+like this:
+
+```
+testnet=0
+maxconnections=16
+listen=1
+```
+
+You can set any value there that you can set by calling the wallet
+with options on the command-line. To see a full list of possible
+values to set, and a brief explaination of what they mean, use:
+
+```
+$ ./mintcoind -?
+```
